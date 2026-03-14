@@ -1,16 +1,51 @@
-# React + Vite
+# Photo Gallery Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a React Photo Gallery application built as part of the Celebrare Frontend Internship Pre-Screening Assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches 30 photos from the Picsum Photos API
+- Displays photos in a responsive grid layout
+- Real-time search filter by author name
+- Favourite photos using a heart icon
+- Favourite photos persist using localStorage
+- Loading spinner while fetching data
+- Error message if API request fails
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- FontAwesome Icons
 
-## Expanding the ESLint configuration
+## React Concepts Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Custom Hook (useFetchPhotos)
+- useReducer for managing favourites
+- useCallback for search handler optimization
+- useMemo for filtering photos efficiently
+
+## API Used
+
+https://picsum.photos/v2/list?limit=30
+
+## Responsive Layout
+
+- Mobile: 1 column
+- Tablet: 2 columns
+- Desktop: 4 columns
+
+## How to Run
+
+Install dependencies:
+
+npm install
+
+Run development server:
+
+npm run dev
+
+Open in browser:
+
+http://localhost:5173
